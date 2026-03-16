@@ -40,8 +40,8 @@ export default function FAQ() {
     return (
         <section className="w-full max-w-4xl px-6 py-24 mx-auto">
             <div className="text-center mb-16">
-                <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Frequently Asked Questions</h2>
-                <p className="mt-4 text-gray-400">Everything you need to know about the SolQuant suite.</p>
+                <h2 className="text-4xl md:text-5xl font-bold tracking-tight">frequently asked questions</h2>
+                <p className="mt-3 text-gray-400 leading-relaxed">Everything you need to know about the SolQuant suite.</p>
             </div>
 
             <div className="space-y-4">

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 interface StrategyManifest {
   id: string;
@@ -47,7 +48,7 @@ export default function ExplorerCard({ strategy }: { strategy: StrategyManifest 
               <div className={`text-[10px] font-bold border px-2 py-0.5 rounded uppercase inline-block ${statusStyle}`}>
                 {strategy.status}
               </div>
-              <h3 className="text-2xl font-bold group-hover:text-solquant-gold transition-colors">
+              <h3 className="text-xl font-bold group-hover:text-solquant-gold transition-colors">
                 {strategy.name}
               </h3>
             </div>
@@ -74,13 +75,13 @@ export default function ExplorerCard({ strategy }: { strategy: StrategyManifest 
           {strategy.best_return_pct !== null && (
             <div className="grid grid-cols-2 gap-4 p-5 rounded-2xl bg-white/[0.02] border border-white/5">
               <div className="space-y-1">
-                <div className="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Best Return</div>
+                <div className="text-[11px] uppercase tracking-wider text-gray-500 font-normal">Best Return</div>
                 <div className={`text-2xl font-bold ${strategy.best_return_pct > 0 ? "text-green-400" : "text-red-400"}`}>
                   {strategy.best_return_pct > 0 ? "+" : ""}{strategy.best_return_pct.toFixed(1)}%
                 </div>
               </div>
               <div className="space-y-1">
-                <div className="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Best Token</div>
+                <div className="text-[11px] uppercase tracking-wider text-gray-500 font-normal">Best Token</div>
                 <div className="text-2xl font-bold text-white">{strategy.best_token}</div>
               </div>
             </div>
@@ -89,10 +90,12 @@ export default function ExplorerCard({ strategy }: { strategy: StrategyManifest 
 
         {/* Footer */}
         <div className="p-8 pt-0 mt-auto">
-          <div className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-solquant-gold/10 border border-solquant-gold/20 text-solquant-gold font-bold text-sm uppercase tracking-wide group-hover:bg-solquant-gold/20 transition-colors">
-            Explore Performance
-            <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
-          </div>
+          <Button variant="outline" size="lg" className="w-full" asChild>
+            <div>
+              Explore Performance
+              <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+            </div>
+          </Button>
         </div>
       </div>
     </Link>

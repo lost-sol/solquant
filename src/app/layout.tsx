@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 // Deployment Verification: GitHub -> Vercel Link Test
-import Image from "next/image";
 import { GoogleAnalytics } from '@next/third-parties/google';
 import AnimatedBackground from "@/components/AnimatedBackground";
-import TopNav from "@/components/TopNav";
+import { Header } from "@/components/Header";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -48,24 +47,14 @@ export default function RootLayout({
             <head>
                 <link rel="preconnect" href="https://fonts.googleapis.com" />
                 <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-                <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
+                <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet" />
             </head>
             <body
                 className="antialiased bg-background text-foreground"
             >
                 <div className="relative flex flex-col min-h-screen">
                     <AnimatedBackground />
-                    <header className="wireframe-box border-b border-border sticky top-0 z-50 bg-[#050505]/80 backdrop-blur-md">
-                        <div className="container mx-auto px-6 py-4 flex justify-between items-center">
-                            <a href="/" className="flex items-center space-x-3 text-2xl font-bold tracking-tighter hover:opacity-80 transition-opacity">
-                                <Image src="/images/logo.png" alt="SolQuant Logo" width={40} height={40} className="object-contain" />
-                                <div className="font-mono text-solquant-gold">
-                                    SolQuant
-                                </div>
-                            </a>
-                            <TopNav />
-                        </div>
-                    </header>
+                    <Header />
                     <main className="flex-grow">
                         {children}
                     </main>

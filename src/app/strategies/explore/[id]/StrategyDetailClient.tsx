@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { Button } from "@/components/ui/button";
 import MetricBadge from "@/components/explorer/MetricBadge";
 import TokenSelector from "@/components/explorer/TokenSelector";
 import TokenComparison from "@/components/explorer/TokenComparison";
@@ -185,17 +186,19 @@ export default function StrategyDetailClient({ data }: { data: StrategyData }) {
                 </p>
               </div>
               
-              <Link
-                href="https://whop.com/solquant/strategist-d2/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-3 px-8 py-4.5 rounded-2xl bg-solquant-gold text-black font-black text-xs uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(212,175,55,0.2)] hover:shadow-[0_0_50px_rgba(212,175,55,0.4)] hover:scale-[1.02] transition-all duration-300 group/btn"
-              >
-                <span>Subscribe via Whop</span>
-                <svg className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </Link>
+              <Button size="lg" className="w-full" asChild>
+                <Link
+                  href="https://whop.com/solquant/strategist-d2/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group/btn gap-2"
+                >
+                  <span>Subscribe via Whop</span>
+                  <svg className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </Link>
+              </Button>
               
               <p className="text-[10px] text-gray-500 font-medium leading-relaxed text-center">
                 By clicking, you will be redirected to our secure store on Whop. Your purchase is subject to our <Link href="/terms" className="text-gray-400 underline hover:text-solquant-gold transition-colors">Terms of Service</Link> and <Link href="/privacy" className="text-gray-400 underline hover:text-solquant-gold transition-colors">Privacy Policy</Link>.

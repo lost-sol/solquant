@@ -69,6 +69,9 @@ export default async function Home() {
                                 <p className="text-gray-400 leading-relaxed max-w-md text-sm md:text-base">
                                     Identifies high-probability liquidity zones where stop hunts and engineered moves originate. See exactly where the market is targeting before price ever gets there.
                                 </p>
+                                <p className="text-gray-400 leading-relaxed max-w-md text-sm md:text-base mt-4">
+                                    Markets are driven by the mechanics of the order book, not just sentiment. In crypto, price movements are often accelerated by liquidity cascades. When price hits a cluster of liquidation levels, the exchange is forced to execute automated &ldquo;Market Sell&rdquo; or &ldquo;Market Buy&rdquo; orders. This creates a feedback loop: one liquidation triggers the next, causing the price to &ldquo;teleport&rdquo; much further and faster than it would during organic trading.
+                                </p>
                             </div>
 
                             <div className="pl-6 mt-8">

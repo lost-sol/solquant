@@ -37,16 +37,21 @@ function PricingTableRow({ ...props }: React.ComponentProps<'tr'>) {
 function PricingTableCell({
     className,
     children,
+    highlight,
     ...props
-}: React.ComponentProps<'td'> & { children: boolean | string }) {
+}: React.ComponentProps<'td'> & { children: boolean | string; highlight?: boolean }) {
     return (
         <td
             data-slot="table-cell"
-            className={cn('p-4 align-middle whitespace-nowrap text-gray-400', className)}
+            className={cn(
+                'p-4 align-middle whitespace-nowrap text-gray-400',
+                highlight && children === true && 'bg-solquant-gold/10',
+                className
+            )}
             {...props}
         >
             {children === true ? (
-                <CheckIcon aria-hidden="true" className="size-4 text-solquant-gold" />
+                <CheckIcon aria-hidden="true" className={cn('size-4', highlight ? 'text-solquant-gold' : 'text-solquant-gold')} />
             ) : children === false ? (
                 <MinusIcon aria-hidden="true" className="size-4 text-white/20" />
             ) : (
@@ -118,6 +123,7 @@ type FeatureValue = boolean | string;
 type FeatureItem = {
     label: string;
     values: FeatureValue[];
+    highlightChecked?: boolean;
 };
 
 export {

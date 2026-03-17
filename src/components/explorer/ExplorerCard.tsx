@@ -15,12 +15,6 @@ interface StrategyManifest {
   best_return_pct: number | null;
 }
 
-const STATUS_STYLES: Record<string, string> = {
-  production: "text-green-400 border-green-400/20 bg-green-400/5",
-  beta: "text-solquant-gold border-solquant-gold/20 bg-solquant-gold/5",
-  experimental: "text-gray-400 border-gray-400/20 bg-gray-400/5",
-};
-
 const TOKEN_DOT_COLORS: Record<string, string> = {
   SOL: "bg-purple-400",
   ETH: "bg-blue-400",
@@ -31,7 +25,6 @@ const TOKEN_DOT_COLORS: Record<string, string> = {
 };
 
 export default function ExplorerCard({ strategy }: { strategy: StrategyManifest }) {
-  const statusStyle = STATUS_STYLES[strategy.status] || STATUS_STYLES.experimental;
   const borderClass = strategy.status === "production" ? "hover:border-solquant-gold/40" : "hover:border-white/20";
 
   return (
@@ -42,17 +35,12 @@ export default function ExplorerCard({ strategy }: { strategy: StrategyManifest 
         )}
 
         <div className="p-8 flex-1 relative">
-          {/* Status + Title */}
+          {/* Title */}
           <div className="flex items-start justify-between mb-4">
-            <div className="space-y-2">
-              <div className={`text-[10px] font-bold border px-2 py-0.5 rounded uppercase inline-block ${statusStyle}`}>
-                {strategy.status}
-              </div>
-              <h3 className="text-xl font-bold group-hover:text-solquant-gold transition-colors">
-                {strategy.name}
-              </h3>
-            </div>
-            <div className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mt-1">
+            <h3 className="text-xl font-bold group-hover:text-solquant-gold transition-colors">
+              {strategy.name}
+            </h3>
+            <div className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mt-1 flex-shrink-0 ml-2">
               {strategy.timeframe}
             </div>
           </div>

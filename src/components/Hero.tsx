@@ -127,7 +127,7 @@ const ScrambledTitle: React.FC = () => {
     return (
         <h1
             ref={elementRef}
-            className="text-5xl md:text-7xl font-bold tracking-tighter text-foreground min-h-[1.2em]"
+            className="whitespace-nowrap font-bold tracking-tighter text-foreground min-h-[1.2em] text-[clamp(2rem,5.5vw,5.5rem)]"
             style={{ fontFamily: "'JetBrains Mono', sans-serif" }}
         >
             stop guessing.
@@ -229,14 +229,14 @@ const RainingLetters: React.FC = () => {
 
 export default function Hero() {
     return (
-        <section className="relative w-full overflow-hidden bg-[#050505] pt-24 pb-0">
+        <section className="relative w-full overflow-hidden bg-[#050505] pt-24 pb-16">
             {/* Raining chars background */}
             <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
                 <RainingLetters />
             </div>
 
             {/* Content */}
-            <div className="relative z-10 flex flex-col items-center text-center px-6 space-y-8">
+            <div className="relative z-10 flex flex-col items-center text-center px-6 space-y-8 w-full">
                 <ScrambledTitle />
 
                 <p className="max-w-2xl text-lg md:text-xl text-gray-400 leading-relaxed">
@@ -251,19 +251,6 @@ export default function Hero() {
                         </svg>
                     </Link>
                 </Button>
-
-                {/* Video below text */}
-                <div className="w-full max-w-2xl mt-8 rounded-2xl overflow-hidden border border-solquant-gold/20 shadow-[0_0_60px_rgba(212,175,55,0.08)]">
-                    <video
-                        autoPlay
-                        loop
-                        muted
-                        playsInline
-                        className="w-full h-auto object-cover opacity-80"
-                    >
-                        <source src="/timelapse_2.mp4" type="video/mp4" />
-                    </video>
-                </div>
             </div>
         </section>
     )

@@ -20,15 +20,16 @@ import { Shield, Users, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const PRICING_FEATURES: FeatureItem[] = [
-    { label: "Trader Indicator Suite", values: [true, true, true] },
-    { label: "Pro Trader Indicator Suite", values: [false, true, true] },
-    { label: "Liquidation Heatmap", values: [false, true, true] },
-    { label: "Open Interest Tools", values: [false, true, true] },
-    { label: "Strategy Signals", values: [false, false, true] },
-    { label: "Backtested Strategies", values: [false, false, true] },
-    { label: "Strategy Explorer", values: [false, false, true] },
+    { label: "Backtested Strategies", values: [false, false, true], highlightChecked: true },
+    { label: "Liquidation Levels", values: [false, true, true], highlightChecked: true },
+    { label: "Foundation TA", values: [true, true, true] },
+    { label: "Trend MTF", values: [true, true, true] },
+    { label: "WaveTrend Oscillator", values: [true, true, true] },
+    { label: "WaveTrend Oscillator CVD-Z", values: [true, true, true] },
+    { label: "HeikenAshi Trend", values: [true, true, true] },
+    { label: "Synthetic Max Pain", values: [true, true, true] },
+    { label: "PVSRA Volume Trend", values: [true, true, true] },
     { label: "Community Library", values: [true, true, true] },
-    { label: "Education Library", values: [true, true, true] },
 ];
 
 export default async function Home() {
@@ -41,34 +42,118 @@ export default async function Home() {
             {/* Hero Section */}
             <Hero />
 
-            {/* Indicator Carousel */}
-            <div className="w-full overflow-hidden bg-[#050505] py-12 border-y border-white/5">
-                <div className="flex animate-scroll hover:[animation-play-state:paused] gap-12 px-6">
-                    {[...wikiArticles, ...wikiArticles].map((article, idx) => (
-                        <Link
-                            key={`${article.id}-${idx}`}
-                            href={`/docs/${article.slug}`}
-                            className="flex-shrink-0 group flex flex-col items-center space-y-4"
-                        >
-                            <div className="relative w-64 h-40 rounded-2xl overflow-hidden border border-white/10 group-hover:border-solquant-gold/50 transition-all duration-500 shadow-2xl">
-                                <Image
-                                    src={article.screenshotUrl || article.imageUrl || '/images/logo.png'}
-                                    alt={article.title}
-                                    fill
-                                    className="object-cover opacity-80 group-hover:opacity-100 transition-opacity"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
+            {/* Indicators Section */}
+            <section id="indicators" className="w-full max-w-screen-2xl px-6 py-32 mx-auto border-t border-white/5">
+                <div className="text-center mb-12">
+                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight">indicators</h2>
+                    <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
+                        Precision-built tools that reveal the market's hidden structure — before the candle closes.
+                    </p>
+                </div>
+
+                {/* Featured: Liquidity Levels */}
+                <Link href="/docs/liquidation-levels" className="group block w-full relative rounded-3xl overflow-hidden bg-[#0a0a0a] border border-white/5 hover:border-solquant-gold/25 transition-all duration-700 shadow-2xl mb-10">
+                    {/* Ambient gold glow on hover */}
+                    <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none bg-[radial-gradient(ellipse_at_left_center,rgba(212,175,55,0.04)_0%,transparent_60%)] z-10" />
+
+                    <div className="flex flex-col lg:flex-row min-h-[400px]">
+                        {/* Left: Content */}
+                        <div className="flex-1 p-10 xl:p-14 flex flex-col justify-between relative z-20">
+                            {/* Vertical gold accent line */}
+                            <div className="absolute top-0 left-0 w-px h-full bg-gradient-to-b from-transparent via-solquant-gold/30 to-transparent" />
+
+                            <div className="pl-6">
+                                <h3 className="text-2xl xl:text-3xl font-bold mb-5 group-hover:text-solquant-gold transition-colors duration-300">
+                                    Liquidity Levels
+                                </h3>
+                                <p className="text-gray-400 leading-relaxed max-w-md text-sm md:text-base">
+                                    Identifies high-probability liquidity zones where stop hunts and engineered moves originate. See exactly where the market is targeting before price ever gets there.
+                                </p>
                             </div>
-                            <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-gray-500 group-hover:text-solquant-gold transition-colors font-mono">
-                                {article.title}
-                            </span>
-                        </Link>
+
+                            <div className="pl-6 mt-8">
+                                <Button variant="outline" size="lg" className="pointer-events-none group-hover:border-solquant-gold/40 group-hover:text-solquant-gold transition-all duration-300">
+                                    View Indicator
+                                    <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                                </Button>
+                            </div>
+                        </div>
+
+                        {/* Right: Video */}
+                        <div className="relative lg:w-[58%] min-h-[260px] lg:min-h-0">
+                            {/* Left-edge fade to blend with card bg */}
+                            <div className="absolute inset-y-0 left-0 w-24 lg:w-40 bg-gradient-to-r from-[#0a0a0a] to-transparent z-10 pointer-events-none" />
+                            {/* Top-edge fade for mobile */}
+                            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#0a0a0a] to-transparent z-10 pointer-events-none lg:hidden" />
+                            <video
+                                autoPlay
+                                loop
+                                muted
+                                playsInline
+                                className="w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-700"
+                            >
+                                <source src="/timelapse_2.mp4" type="video/mp4" />
+                            </video>
+                        </div>
+                    </div>
+                </Link>
+
+                {/* Scrolling carousel */}
+                <div className="w-full overflow-hidden py-8 mb-10 border-y border-white/5">
+                    <div className="flex animate-scroll hover:[animation-play-state:paused] gap-12 px-6">
+                        {[...wikiArticles, ...wikiArticles].map((article: any, idx: number) => (
+                            <Link
+                                key={`${article.id}-${idx}`}
+                                href={`/docs/${article.slug}`}
+                                className="flex-shrink-0 group flex flex-col items-center space-y-4"
+                            >
+                                <div className="relative w-64 h-40 rounded-2xl overflow-hidden border border-white/10 group-hover:border-solquant-gold/50 transition-all duration-500 shadow-2xl">
+                                    <Image
+                                        src={article.screenshotUrl || article.imageUrl || '/images/logo.png'}
+                                        alt={article.title}
+                                        fill
+                                        className="object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                                    />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
+                                </div>
+                                <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-gray-500 group-hover:text-solquant-gold transition-colors font-mono">
+                                    {article.title}
+                                </span>
+                            </Link>
+                        ))}
+                    </div>
+                </div>
+
+                <div className="text-center">
+                    <Button variant="ghost" size="lg" asChild>
+                        <Link href="/docs">View All Indicators</Link>
+                    </Button>
+                </div>
+            </section>
+
+            {/* Strategies Section */}
+            <section id="strategies" className="w-full max-w-screen-2xl px-6 py-32 mx-auto border-t border-white/5">
+                <div className="text-center mb-16">
+                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight">trading strategies</h2>
+                    <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
+                        Deep-dive into backtested performance across tokens, parameters, and market conditions.
+                        Full transparency on returns, drawdowns, and individual trades.
+                    </p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                    {manifest.strategies.slice(0, 3).map((strategy) => (
+                        <ExplorerCard key={strategy.id} strategy={strategy} />
                     ))}
                 </div>
-            </div>
+                <div className="text-center">
+                    <Button variant="ghost" size="lg" asChild>
+                        <Link href="/strategies">View All Strategies</Link>
+                    </Button>
+                </div>
+            </section>
 
             {/* Pricing / Product Suites */}
-            <section id="suites" className="w-full px-6 py-24 mx-auto border-t border-white/5">
+            <section id="suites" className="w-full px-6 py-32 mx-auto border-t border-white/5">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tight">choose your level. own your edge.</h2>
                     <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
@@ -157,7 +242,7 @@ export default async function Home() {
                             <PricingTableRow key={index}>
                                 <PricingTableHead className="text-gray-400">{feature.label}</PricingTableHead>
                                 {feature.values.map((value, i) => (
-                                    <PricingTableCell key={i}>{value}</PricingTableCell>
+                                    <PricingTableCell key={i} highlight={feature.highlightChecked}>{value}</PricingTableCell>
                                 ))}
                             </PricingTableRow>
                         ))}
@@ -167,22 +252,6 @@ export default async function Home() {
 
             {/* Testimonials */}
             <Testimonials />
-
-            {/* Strategies Section */}
-            <section id="strategies" className="w-full max-w-screen-2xl px-6 py-24 mx-auto border-t border-white/5">
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight">trading strategies</h2>
-                    <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
-                        Deep-dive into backtested performance across tokens, parameters, and market conditions.
-                        Full transparency on returns, drawdowns, and individual trades.
-                    </p>
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {manifest.strategies.map((strategy) => (
-                        <ExplorerCard key={strategy.id} strategy={strategy} />
-                    ))}
-                </div>
-            </section>
 
             {/* The Development Lab */}
             <section className="w-full max-w-screen-2xl px-6 md:px-12 py-12 border-t border-white/5">

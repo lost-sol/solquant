@@ -1,6 +1,2524 @@
 {
   "roadmap": [
     {
+      "id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d",
+      "title": "Beyond the Chart: Fusing Macro Liquidity and Crypto-Native Signals",
+      "slug": "beyond-the-chart-fusing-macro-liquidity-and-crypto-native-signals",
+      "status": "Research",
+      "date": "2026-03-22",
+      "description": "",
+      "imageUrl": "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_0_5ba8eb8a.jpg",
+      "blocks": [
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8156-8f7a-cc1a0d24e6aa",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "As quantitative traders, it's easy to get tunnel vision looking only at price and volume. We recently stepped back to conduct a comprehensive, two-part research study on ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "As quantitative traders, it's easy to get tunnel vision looking only at price and volume. We recently stepped back to conduct a comprehensive, two-part research study on ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "exogenous signals",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "exogenous signals",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "—data strictly outside of the core asset's technicals. Our goal was simple: Is there statistically meaningful, tradeable correlation between macro/crypto-native data and Bitcoin's price behavior?",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "—data strictly outside of the core asset's technicals. Our goal was simple: Is there statistically meaningful, tradeable correlation between macro/crypto-native data and Bitcoin's price behavior?",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-818a-bf5b-e0bf75671049",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "We investigated everything from the Federal Reserve's balance sheet to stablecoin issuance and open interest dynamics. What we found was that while many signals are far too noisy to be used as directional triggers, a select few serve as exceptionally powerful ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "We investigated everything from the Federal Reserve's balance sheet to stablecoin issuance and open interest dynamics. What we found was that while many signals are far too noisy to be used as directional triggers, a select few serve as exceptionally powerful ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "filters and circuit breakers",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "filters and circuit breakers",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ".",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ".",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8149-ac8c-e95c2ec27174",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Here is our synthesis of the \"Minimal Signal Set\" that actually matters.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Here is our synthesis of the \"Minimal Signal Set\" that actually matters.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8157-ab4e-c042920f93e0",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-810d-b1cd-d950d20ab95d",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "1. The Fuel: Net Liquidity (Macro Regime)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "1. The Fuel: Net Liquidity (Macro Regime)",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81f6-86b7-d93ddb4bffcb",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Gross macro metrics like the M2 money supply or the Fed's raw balance sheet (WALCL) proved too slow and noisy. Instead, we found a much more precise leading indicator in ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Gross macro metrics like the M2 money supply or the Fed's raw balance sheet (WALCL) proved too slow and noisy. Instead, we found a much more precise leading indicator in ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Net Liquidity",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Net Liquidity",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ":",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ":",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-805c-a6a4-de5be7e04290",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:53:00.000Z",
+          "last_edited_time": "2026-03-22T14:54:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "callout",
+          "callout": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Net Liquidity = Fed Balance Sheet (WALCL) − Reverse Repo Facility (RRP) − Treasury General Account (TGA)",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Net Liquidity = Fed Balance Sheet (WALCL) − Reverse Repo Facility (RRP) − Treasury General Account (TGA)",
+                "href": null
+              }
+            ],
+            "icon": {
+              "type": "external",
+              "external": {
+                "url": "https://www.notion.so/icons/code_yellow.svg"
+              }
+            },
+            "color": "gray_background"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-818c-9b00-c2e43eea9585",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The Finding: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The Finding: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Net Liquidity represents the actual \"fuel\" available in the financial system. We observed that the major drain of the Reverse Repo Facility in 2023 was a primary driver of the BTC breakout, overriding traditional bearish macro signals. Net Liquidity serves as our long-term trend permission filter.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Net Liquidity represents the actual \"fuel\" available in the financial system. We observed that the major drain of the Reverse Repo Facility in 2023 was a primary driver of the BTC breakout, overriding traditional bearish macro signals. Net Liquidity serves as our long-term trend permission filter.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-80af-b245-fd9e92ff6380",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:46:00.000Z",
+          "last_edited_time": "2026-03-22T14:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-80af-b245-fd9e92ff6380_5ba8eb8a.jpg"
+            }
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8185-8ad7-e9821621bd25",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-816c-a73c-d57b7f574efb",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "2. The Global Switch: VIX & Market Stress",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "2. The Global Switch: VIX & Market Stress",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81cb-b0b6-e530d6a60d9f",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Crypto behaves as a high-beta risk asset. We segmented market conditions into 'Low Fear', 'Elevated', and 'Stress' regimes based on the VIX.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Crypto behaves as a high-beta risk asset. We segmented market conditions into 'Low Fear', 'Elevated', and 'Stress' regimes based on the VIX.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8132-969b-c517107a83b9",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The Finding: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The Finding: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "BTC exhibits significantly higher Sharpe ratios during VIX ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "BTC exhibits significantly higher Sharpe ratios during VIX ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "'Stress'",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "'Stress'",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " (>25) and ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " (>25) and ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "'Low Fear'",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "'Low Fear'",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " (<15) regimes. Most interestingly, correlation with equities (SPY/QQQ) spikes dramatically during the ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " (<15) regimes. Most interestingly, correlation with equities (SPY/QQQ) spikes dramatically during the ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "'Elevated'",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "'Elevated'",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " regime (15-25), acting as a contagion warning.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " regime (15-25), acting as a contagion warning.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8178-8849-dc67b41f0106",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "VIX is our global risk-off binary switch: when it enters the 15-25 danger zone, sizing should be reduced.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "VIX is our global risk-off binary switch: when it enters the 15-25 danger zone, sizing should be reduced.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8076-ac0e-ea01f0d2b4fd",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:46:00.000Z",
+          "last_edited_time": "2026-03-22T14:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-8076-ac0e-ea01f0d2b4fd_e8adc1ed.jpg"
+            }
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-815b-b5fa-f199b0be16ea",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8118-b8ea-e33a2d51feb8",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "3. Scheduled Volatility: CPI and Options Expiries",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "3. Scheduled Volatility: CPI and Options Expiries",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81dd-8412-c41ee5e6e215",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Volatility is not random. We analyzed specific calendar events, notably CPI releases and Deribit's monthly options expiries.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Volatility is not random. We analyzed specific calendar events, notably CPI releases and Deribit's monthly options expiries.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8122-bbff-c974e6cb8465",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The Finding: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The Finding: ",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8117-9663-c04299abfe58",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "CPI Spikes: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CPI Spikes: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "CPI releases drive a reliable ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "CPI releases drive a reliable ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "1.35x volatility multiplier",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "1.35x volatility multiplier",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " within a +/- 12h window.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " within a +/- 12h window.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81f1-b041-eaa05b1979d2",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Options Expiry: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Options Expiry: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Volatility clusters heavily in the 72h lead-up to Deribit monthly expiries (averaging an 8.64% range) and visibly settles post-resolution (7.37% range).",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Volatility clusters heavily in the 72h lead-up to Deribit monthly expiries (averaging an 8.64% range) and visibly settles post-resolution (7.37% range).",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81e2-aed9-e38f2a1e9d52",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "These known windows are prime candidates for ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "These known windows are prime candidates for ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Circuit Breakers",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Circuit Breakers",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "—taking the system offline or tightening stops to survive the chop.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "—taking the system offline or tightening stops to survive the chop.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8091-a4a0-fbb373ebbe38",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:46:00.000Z",
+          "last_edited_time": "2026-03-22T14:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-8091-a4a0-fbb373ebbe38_96ef86a7.jpg"
+            }
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8136-9dd8-ca7607536a34",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-817e-b888-de14ee6871c4",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "4. The Crypto Ecosystem: Stablecoin Momentum",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "4. The Crypto Ecosystem: Stablecoin Momentum",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-812e-a6ef-c132814de57d",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "To gauge crypto-native dry powder, we analyzed the combined market capitalization of USDT and USDC, focusing on the 30-day rate of change.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "To gauge crypto-native dry powder, we analyzed the combined market capitalization of USDT and USDC, focusing on the 30-day rate of change.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8186-ab7e-f651d7aff599",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The Finding: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The Finding: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "This is the ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "This is the ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "strongest leading indicator",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "strongest leading indicator",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " we found.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " we found.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81a3-a890-c9925a6d6a20",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Expansion (>2% monthly growth): ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Expansion (>2% monthly growth): ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Led to +2.65% mean 30-day forward returns in BTC.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Led to +2.65% mean 30-day forward returns in BTC.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8134-b2b4-e5d168084408",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "bulleted_list_item",
+          "bulleted_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Contraction (<-1% shrinkage): ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Contraction (<-1% shrinkage): ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Plunged to -6.32% mean 30-day forward returns.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Plunged to -6.32% mean 30-day forward returns.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8102-b860-c1697a4d268b",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Stablecoin momentum acts as an intermediate trend bias. If stablecoin supply is shrinking, the market is structurally starved for bids.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Stablecoin momentum acts as an intermediate trend bias. If stablecoin supply is shrinking, the market is structurally starved for bids.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8010-b136-c03c2f6818c3",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:46:00.000Z",
+          "last_edited_time": "2026-03-22T14:46:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-8010-b136-c03c2f6818c3_3f8eae09.jpg"
+            }
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8149-8cde-d684a0cc9481",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8143-97aa-fac2f168b081",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "5. Leverage Exhaustion: OI Divergence",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "5. Leverage Exhaustion: OI Divergence",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8171-b9ba-f402ff31f63a",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Open Interest (OI) naturally grows with price, so we normalized OI (by dividing by price) and tracked 30-day rolling Z-scores to spot abnormal leverage buildups.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Open Interest (OI) naturally grows with price, so we normalized OI (by dividing by price) and tracked 30-day rolling Z-scores to spot abnormal leverage buildups.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8127-8fd4-c1396bce4889",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The Finding: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The Finding: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Not all OI expansion is equal. If OI spikes rapidly without price follow-through (what we term a ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Not all OI expansion is equal. If OI spikes rapidly without price follow-through (what we term a ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "DIVERGENT",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "DIVERGENT",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " event), it reliably marks a local top or a \"wash\" setup. Divergent events preceded a mean -1.41% return over the next 72 hours. It is an excellent short-term filter to prevent buying the top of a levered run.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " event), it reliably marks a local top or a \"wash\" setup. Divergent events preceded a mean -1.41% return over the next 72 hours. It is an excellent short-term filter to prevent buying the top of a levered run.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8080-9695-e2c9923ac9df",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:47:00.000Z",
+          "last_edited_time": "2026-03-22T14:47:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-8080-9695-e2c9923ac9df_f488e830.jpg"
+            }
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81b0-bfe2-e7fd24e55f48",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "divider",
+          "divider": {},
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81e1-a8e3-fc0d4c940554",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "heading_2",
+          "heading_2": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Conclusion: The Minimal Signal Set",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Conclusion: The Minimal Signal Set",
+                "href": null
+              }
+            ],
+            "is_toggleable": false,
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8142-af4d-d5c908550c0e",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "The true test of any indicator set is ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "The true test of any indicator set is ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "orthogonality",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "orthogonality",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "—are they just different ways of measuring the same thing? We ran cross-correlations across the final signal set, and impressively, ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "—are they just different ways of measuring the same thing? We ran cross-correlations across the final signal set, and impressively, ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "all signals exhibited a correlation of r < 0.4 with one another",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "all signals exhibited a correlation of r < 0.4 with one another",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": ".",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": ".",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81ec-bf8d-cae220ffd44a",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "They are definitively measuring distinct failure modes:",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "They are definitively measuring distinct failure modes:",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-819d-b398-c540f5872f57",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "numbered_list_item",
+          "numbered_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "VIX: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "VIX: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Global Risk-Off",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Global Risk-Off",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-814f-8499-cb068948f577",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "numbered_list_item",
+          "numbered_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Net Liquidity: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Net Liquidity: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Macro Fuel",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Macro Fuel",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-81ad-a079-c4f43da598f6",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "numbered_list_item",
+          "numbered_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Stablecoin Momentum: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Stablecoin Momentum: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Ecosystem Dry Powder",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Ecosystem Dry Powder",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-816d-91c5-e81fdd83cb0f",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "numbered_list_item",
+          "numbered_list_item": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "OI Divergence: ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "OI Divergence: ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Leverage Exhaustion",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Leverage Exhaustion",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-8150-b4d3-ed73284ec9b2",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T13:55:00.000Z",
+          "last_edited_time": "2026-03-22T13:55:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "88f860ea-3a26-4f0d-98ce-13ca9ab3a60b"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Is there a \"there\" there? ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Is there a \"there\" there? ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "Absolutely.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "Absolutely.",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " But the edge lies in using these signals as ",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " But the edge lies in using these signals as ",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "filters and circuit breakers",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "filters and circuit breakers",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": " to grant permission for technical strategies, rather than trying to trade them blindly.",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": " to grant permission for technical strategies, rather than trying to trade them blindly.",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false
+        },
+        {
+          "object": "block",
+          "id": "32b2e378-b76a-80d9-8ef8-e6f0edec4c3f",
+          "parent": {
+            "type": "page_id",
+            "page_id": "32b2e378-b76a-81c1-a82c-fc20ea6f226d"
+          },
+          "created_time": "2026-03-22T14:47:00.000Z",
+          "last_edited_time": "2026-03-22T14:47:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "0e9cfc00-803f-4f56-9f94-3903a58db10f"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "image",
+          "image": {
+            "type": "external",
+            "external": {
+              "url": "/images/notion/32b2e378-b76a-80d9-8ef8-e6f0edec4c3f_2391b262.jpg"
+            }
+          },
+          "archived": false
+        }
+      ],
+      "previewParagraphs": [
+        "As quantitative traders, it's easy to get tunnel vision looking only at price and volume. We recently stepped back to conduct a comprehensive, two-part research study on exogenous signals—data strictly outside of the core asset's technicals. Our goal was simple: Is there statistically meaningful, tradeable correlation between macro/crypto-native data and Bitcoin's price behavior?",
+        "We investigated everything from the Federal Reserve's balance sheet to stablecoin issuance and open interest dynamics. What we found was that while many signals are far too noisy to be used as directional triggers, a select few serve as exceptionally powerful filters and circuit breakers."
+      ],
+      "previewImageUrls": [
+        "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_0_5ba8eb8a.jpg",
+        "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_1_e8adc1ed.jpg"
+      ],
+      "previewOgImageUrls": [
+        "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_0_5ba8eb8a-og.jpg",
+        "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_1_e8adc1ed-og.jpg"
+      ],
+      "ogImageUrl": "/images/notion/32b2e378-b76a-81c1-a82c-fc20ea6f226d_preview_0_5ba8eb8a-og.jpg"
+    },
+    {
       "id": "31a2e378-b76a-8085-ada6-f4a4cc99ede4",
       "title": "Strategies are Coming",
       "slug": "strategies-are-coming",

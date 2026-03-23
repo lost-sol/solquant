@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getRoadmap, getPageContent } from "@/lib/notion";
 import NotionRenderer from "@/components/NotionRenderer";
 import { notFound } from "next/navigation";
+import Link from "next/link";
 
 type Props = {
     params: Promise<{ slug: string }>
@@ -107,12 +108,12 @@ export default async function RoadmapDetailPage({ params }: Props) {
                 <NotionRenderer blocks={blocks} />
                 
                 <div className="mt-20 pt-12 border-t border-white/5">
-                    <a 
-                        href="/" 
+                    <Link 
+                        href="/lab" 
                         className="text-solquant-gold hover:text-yellow-600 transition-colors font-mono text-sm flex items-center gap-2 group"
                     >
-                        <span className="group-hover:-translate-x-1 transition-transform">←</span> Back to Development Lab
-                    </a>
+                        <span className="group-hover:-translate-x-1 transition-transform">←</span> Back to Lab
+                    </Link>
                 </div>
             </div>
         </div>

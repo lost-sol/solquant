@@ -5,14 +5,10 @@ import NeuralBackground from "@/components/ui/flow-field-background";
 
 export default function AnimatedBackground() {
     const pathname = usePathname();
-    const isHome = pathname === "/";
-    const topOffset = isHome ? 800 : 0;
+    if (pathname !== "/") return null;
 
     return (
-        <div
-            style={{ top: topOffset }}
-            className="absolute left-0 w-full bottom-0 z-[-1] pointer-events-none opacity-60 mix-blend-screen"
-        >
+        <div className="absolute left-0 w-full bottom-0 z-[-1] pointer-events-none opacity-60 mix-blend-screen" style={{ top: 800 }}>
             <NeuralBackground
                 color="#D4AF37"
                 trailOpacity={0.1}

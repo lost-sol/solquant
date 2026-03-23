@@ -12,18 +12,10 @@ export default async function EducationPage() {
 
     return (
         <div className="prose prose-invert max-w-none">
-            <h1 className="text-4xl tracking-tight mb-4">Trading Education & Best Practices</h1>
+            <h1 className="text-4xl tracking-tight mb-4">education</h1>
             <p className="text-xl text-gray-400 font-mono mb-8">
-                Master the psychological and mechanical edge required for professional trading.
+                The psychological and mechanical edge required for professional trading.
             </p>
-
-            <div className="py-6 my-8 border-l-2 border-solquant-gold pl-6">
-                <h2 className="text-2xl font-bold mb-2">Philosophy of Edge</h2>
-                <p className="text-gray-300">
-                    Indicators are only as powerful as the hands that use them. This section is dedicated to 
-                    developing the mental framework and execution strategies used by institutional desks.
-                </p>
-            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
                 {articles.map((article: any) => (
@@ -34,9 +26,9 @@ export default async function EducationPage() {
                             </div>
                         )}
                         <div className="p-5 flex flex-col flex-grow">
-                            <h3 className="font-bold text-lg text-white flex items-center mb-2 group-hover:text-[#e0a82e] transition-colors">
+                            <p className="font-bold text-lg text-white mb-2 group-hover:text-[#e0a82e] transition-colors">
                                 {article.title}
-                            </h3>
+                            </p>
                             <p className="text-sm font-mono text-gray-400 mb-4 flex-grow leading-relaxed line-clamp-2">
                                 {article.summary || "Select to learn more about this best practice."}
                             </p>

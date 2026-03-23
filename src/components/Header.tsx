@@ -12,7 +12,7 @@ const links = [
     { label: 'home', href: '/' },
     { label: 'indicators', href: '/docs' },
     { label: 'strategies', href: '/strategies' },
-    { label: 'education', href: '/education' },
+    { label: 'lab', href: '/lab' },
 ];
 
 export function Header() {

@@ -12,19 +12,10 @@ export default async function DocsPage() {
 
     return (
         <div className="prose prose-invert max-w-none">
-            <h1 className="text-4xl tracking-tight mb-4">SolQuant Indicators</h1>
+            <h1 className="text-4xl tracking-tight mb-4">indicators</h1>
             <p className="text-xl text-gray-400 font-mono mb-8">
-                Welcome to the technical authority hub. We decode market mechanics before we explain settings.
+                We decode market mechanics before we explain settings.
             </p>
-
-            <div className="py-6 my-8 border-l-2 border-solquant-gold pl-6">
-                <h2 className="text-2xl font-bold mb-2">Our Philosophy</h2>
-                <p className="text-gray-300">
-                    "Momentum is velocity, but Liquidity is gravity." We focus on institutional footprint,
-                    whale traps, and the hidden structure of volume. Please select a topic from the sidebar
-                    to dive deep into the specific algorithms and indicators that power the SolQuant edge.
-                </p>
-            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
                 {articles.map((article: any) => {
@@ -45,9 +36,9 @@ export default async function DocsPage() {
                                 </div>
                             )}
                             <div className="p-5 flex flex-col flex-grow">
-                                <h3 className="font-bold text-lg text-white flex items-center mb-2 group-hover:text-[#e0a82e] transition-colors">
+                                <p className="font-bold text-lg text-white flex items-center mb-2 group-hover:text-[#e0a82e] transition-colors">
                                     {article.title}
-                                </h3>
+                                </p>
                                 <p className="text-sm font-mono text-gray-400 mb-4 flex-grow leading-relaxed line-clamp-2">
                                     {article.hook || article.summary || "Select to view detailed mechanics and configuration."}
                                 </p>

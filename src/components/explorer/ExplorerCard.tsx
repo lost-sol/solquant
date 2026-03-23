@@ -37,9 +37,9 @@ export default function ExplorerCard({ strategy }: { strategy: StrategyManifest 
         <div className="p-8 flex-1 relative">
           {/* Title */}
           <div className="flex items-start justify-between mb-4">
-            <h3 className="text-xl font-bold group-hover:text-solquant-gold transition-colors">
+            <p className="font-mono text-xl font-bold group-hover:text-solquant-gold transition-colors">
               {strategy.name}
-            </h3>
+            </p>
             <div className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mt-1 flex-shrink-0 ml-2">
               {strategy.timeframe}
             </div>

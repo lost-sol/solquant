@@ -15,7 +15,7 @@ export default function SidebarLink({ href, children }: SidebarLinkProps) {
     return (
         <Link
             href={href}
-            className={`text-sm transition-colors block py-1 lowercase ${
+            className={`text-sm transition-colors block py-1 ${
                 isActive
                     ? "text-solquant-gold font-bold"
                     : "text-gray-300 hover:text-white"

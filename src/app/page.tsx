@@ -63,9 +63,9 @@ export default async function Home() {
                             <div className="absolute top-0 left-0 w-px h-full bg-gradient-to-b from-transparent via-solquant-gold/30 to-transparent" />
 
                             <div className="pl-6">
-                                <h3 className="text-2xl xl:text-3xl font-bold mb-5 group-hover:text-solquant-gold transition-colors duration-300">
+                                <p className="font-mono text-2xl xl:text-3xl font-bold mb-5 group-hover:text-solquant-gold transition-colors duration-300">
                                     Liquidity Levels
-                                </h3>
+                                </p>
                                 <p className="text-gray-400 leading-relaxed max-w-md text-sm md:text-base">
                                     Identifies high-probability liquidity zones where stop hunts and engineered moves originate. See exactly where the market is targeting before price ever gets there.
                                 </p>
@@ -256,86 +256,77 @@ export default async function Home() {
             {/* Testimonials */}
             <Testimonials />
 
-            {/* The Development Lab */}
-            <section className="w-full max-w-screen-2xl px-6 md:px-12 py-12 border-t border-white/5">
-                <div className="p-4 md:p-8 rounded-2xl">
-                    <div className="text-center mb-16 max-w-3xl mx-auto">
-                        <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">the development lab</h2>
-                        <p className="text-sm text-gray-500 leading-relaxed">
-                            <span className="inline-flex items-center gap-1.5 text-solquant-gold font-medium"><span className="w-1.5 h-1.5 rounded-full bg-solquant-gold animate-pulse shadow-[0_0_6px_rgba(212,175,55,0.5)]"></span>Live</span> — SolQuant is always evolving. Here's a live look at the indicators we're currently polishing and the new tools we're dreaming up.
-                        </p>
-                    </div>
+            {/* Lab Section */}
+            <section className="w-full max-w-7xl px-6 py-32 mx-auto border-t border-white/5">
+                {/* Section header */}
+                <div className="text-center mb-16">
+                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight">lab</h2>
+                    <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
+                        Internal research, upcoming releases, and platform updates.
+                    </p>
+                </div>
 
-                    <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 lg:gap-8">
-                        {roadmapItems.map((item: any) => {
-                            let formattedDate = "";
-                            if (item.date) {
-                                const [year, month, day] = item.date.split('-').map(Number);
-                                const dateObj = new Date(year, month - 1, day);
-                                formattedDate = dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-                            }
+                {/* Featured post */}
+                {roadmapItems[0] && (() => {
+                    const item = roadmapItems[0];
+                    const thumbnail = item.previewImageUrls?.[0] ?? (item.imageUrl !== '/images/logo.png' ? item.imageUrl : null);
+                    const preview = item.previewParagraphs?.[0] ?? item.description ?? "";
+                    const date = item.date ? (() => { const [y,m,d] = item.date.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); })() : "";
+                    return (
+                        <Link href={`/lab/${item.slug}`} className="group flex flex-col bg-[#141414] hover:bg-[#1a1a1a] border border-white/5 rounded-lg overflow-hidden transition-all duration-300 mb-6">
+                            {thumbnail && (
+                                <div className="w-full h-72 bg-black border-b border-white/5 overflow-hidden">
+                                    <img src={thumbnail} alt={item.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
+                                </div>
+                            )}
+                            <div className="p-7 flex flex-col gap-3">
+                                {item.status && <span className="text-xs font-mono text-solquant-gold/70 uppercase tracking-widest">{item.status}</span>}
+                                <p className="font-mono font-bold text-2xl text-white group-hover:text-[#e0a82e] transition-colors leading-snug">{item.title}</p>
+                                {preview && <p className="text-sm font-mono text-gray-400 leading-relaxed line-clamp-3 max-w-3xl">{preview}</p>}
+                                <div className="flex items-center gap-2 pt-4 mt-auto border-t border-white/5">
+                                    <Image src="/images/logo.png" alt="SolQuant" width={16} height={16} className="opacity-50 rounded-full" />
+                                    <span className="text-xs font-mono text-gray-500">SolQuant</span>
+                                    {date && <span className="text-xs font-mono text-gray-600">· {date}</span>}
+                                </div>
+                            </div>
+                        </Link>
+                    );
+                })()}
 
+                {/* 3-column grid — next 3 posts */}
+                {roadmapItems.length > 1 && (
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                        {roadmapItems.slice(1, 4).map((item: any) => {
+                            const thumbnail = item.previewImageUrls?.[0] ?? (item.imageUrl !== '/images/logo.png' ? item.imageUrl : null);
+                            const preview = item.previewParagraphs?.[0] ?? item.description ?? "";
+                            const date = item.date ? (() => { const [y,m,d] = item.date.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); })() : "";
                             return (
-                                <Link key={item.id} href={`/lab/${item.slug}`} className="break-inside-avoid mb-6 lg:mb-8 group block">
-                                    <div className="flex flex-col p-6 bg-[#0a0a0a] border border-white/5 hover:border-solquant-gold/30 transition-all duration-300 gap-4 rounded-2xl group-hover:bg-[#111111] shadow-xl hover:scale-[1.02]">
-                                        <div className="flex flex-col gap-2">
-                                            <div className="flex items-start justify-between gap-2">
-                                                <span className="font-bold text-xl text-white group-hover:text-solquant-gold transition-colors leading-tight">{item.title}</span>
-                                                <span className="text-[10px] font-medium text-solquant-gold uppercase tracking-wider whitespace-nowrap flex-shrink-0">
-                                                    {item.status}
-                                                </span>
-                                            </div>
-                                            {formattedDate && (
-                                                <span className="text-xs text-gray-500 uppercase tracking-widest">
-                                                    {formattedDate}
-                                                </span>
-                                            )}
+                                <Link key={item.id} href={`/lab/${item.slug}`} className="group flex flex-col bg-[#141414] hover:bg-[#1a1a1a] border border-white/5 rounded-lg overflow-hidden transition-all duration-300">
+                                    {thumbnail && (
+                                        <div className="w-full h-40 bg-black border-b border-white/5 overflow-hidden">
+                                            <img src={thumbnail} alt={item.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
                                         </div>
-
-                                        <div className="space-y-4">
-                                            {item.previewParagraphs && item.previewParagraphs.length > 0 ? (
-                                                <div className="space-y-3">
-                                                    {item.previewParagraphs.map((p: string, i: number) => (
-                                                        <p key={i} className="text-sm text-gray-400 leading-relaxed line-clamp-3">{p}</p>
-                                                    ))}
-                                                </div>
-                                            ) : (
-                                                item.description && (
-                                                    <p className="text-sm text-gray-400 leading-relaxed line-clamp-3">{item.description}</p>
-                                                )
-                                            )}
-
-                                            {item.previewImageUrls && item.previewImageUrls.length > 0 ? (
-                                                <div className="grid gap-4 grid-cols-1">
-                                                    {item.previewImageUrls.map((url: string, i: number) => (
-                                                        <div key={i} className="relative w-full rounded-xl overflow-hidden border border-white/10 bg-black shadow-inner">
-                                                            <img
-                                                                src={url}
-                                                                alt={item.title}
-                                                                className="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
-                                                            />
-                                                            <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
-                                                        </div>
-                                                    ))}
-                                                </div>
-                                            ) : (
-                                                (item.imageUrl && item.imageUrl !== '/images/logo.png') && (
-                                                    <div className="relative w-full rounded-xl overflow-hidden border border-white/10 bg-black shadow-inner">
-                                                        <img
-                                                            src={item.imageUrl}
-                                                            alt={item.title}
-                                                            className="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
-                                                        />
-                                                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
-                                                    </div>
-                                                )
-                                            )}
+                                    )}
+                                    <div className="p-5 flex flex-col flex-grow gap-1">
+                                        {item.status && <span className="text-xs font-mono text-solquant-gold/70 uppercase tracking-widest">{item.status}</span>}
+                                        <p className="font-mono font-bold text-base text-white group-hover:text-[#e0a82e] transition-colors leading-snug">{item.title}</p>
+                                        <p className="text-sm font-mono text-gray-400 leading-relaxed line-clamp-2 flex-grow">{preview}</p>
+                                        <div className="flex items-center gap-2 pt-4 mt-auto border-t border-white/5">
+                                            <Image src="/images/logo.png" alt="SolQuant" width={16} height={16} className="opacity-50 rounded-full" />
+                                            <span className="text-xs font-mono text-gray-500">SolQuant</span>
+                                            {date && <span className="text-xs font-mono text-gray-600">· {date}</span>}
                                         </div>
                                     </div>
                                 </Link>
                             );
                         })}
                     </div>
+                )}
+
+                <div className="text-center">
+                    <Button variant="ghost" size="lg" asChild>
+                        <Link href="/lab">View All Posts</Link>
+                    </Button>
                 </div>
             </section>
 
@@ -358,9 +349,9 @@ export default async function Home() {
                                     </div>
                                 )}
                                 <div className="p-5 flex flex-col flex-grow">
-                                    <h3 className="font-bold text-lg text-white mb-2 group-hover:text-solquant-gold transition-colors">
+                                    <p className="font-mono font-bold text-lg text-white mb-2 group-hover:text-solquant-gold transition-colors">
                                         {article.title}
-                                    </h3>
+                                    </p>
                                     <p className="text-sm font-mono text-gray-400 flex-grow leading-relaxed line-clamp-2">
                                         {article.hook || article.summary || "Select to view detailed mechanics and configuration."}
                                     </p>

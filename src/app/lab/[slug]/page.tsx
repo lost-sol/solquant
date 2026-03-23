@@ -92,7 +92,7 @@ export default async function RoadmapDetailPage({ params }: Props) {
                             <span className="inline-flex items-center self-start px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-solquant-gold/10 text-solquant-gold border border-solquant-gold/20 uppercase tracking-widest mb-3">
                                 {roadmapItem.status}
                             </span>
-                            <h1 className="text-4xl md:text-5xl tracking-tight mb-0">{roadmapItem.title}</h1>
+                            <h1 className="text-4xl md:text-5xl tracking-tight mb-0" style={{ textTransform: 'none' }}>{roadmapItem.title}</h1>
                             {roadmapItem.date && (
                                 <p className="text-gray-500 font-mono text-xs uppercase tracking-widest mt-4">
                                     {new Date(roadmapItem.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}

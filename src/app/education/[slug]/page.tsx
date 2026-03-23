@@ -98,7 +98,7 @@ export default async function EducationArticlePage({ params }: Props) {
             <div className="flex flex-col gap-4 mb-4">
                 <div className="flex flex-col">
 
-                    <h1 className="text-4xl md:text-5xl tracking-tight mb-0">{articleMeta.title}</h1>
+                    <h1 className="text-4xl md:text-5xl tracking-tight mb-0" style={{ textTransform: 'none' }}>{articleMeta.title}</h1>
                 </div>
             </div>
 

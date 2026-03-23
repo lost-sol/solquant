@@ -69,19 +69,19 @@ const RenderBlocks = ({ blocks }: { blocks: any[] }) => {
 
                     case 'heading_1':
                         return (
-                            <h1 key={block.id} className={`text-4xl mt-12 mb-6 border-b border-border pb-4 ${blockColor || 'text-white'}`}>
+                            <h1 key={block.id} className={`text-4xl mt-12 mb-6 border-b border-border pb-4 ${blockColor || 'text-white'}`} style={{ textTransform: 'none' }}>
                                 {renderRichText(blockContent.rich_text, blockColor)}
                             </h1>
                         );
                     case 'heading_2':
                         return (
-                            <h2 key={block.id} className={`text-3xl font-bold mt-10 mb-4 ${blockColor || 'text-white'}`}>
+                            <h2 key={block.id} className={`text-3xl font-bold mt-10 mb-4 ${blockColor || 'text-white'}`} style={{ textTransform: 'none' }}>
                                 {renderRichText(blockContent.rich_text, blockColor)}
                             </h2>
                         );
                     case 'heading_3':
                         return (
-                            <h3 key={block.id} className={`text-2xl font-bold mt-8 mb-3 ${blockColor || 'text-gray-200'}`}>
+                            <h3 key={block.id} className={`text-2xl font-bold mt-8 mb-3 ${blockColor || 'text-gray-200'}`} style={{ textTransform: 'none' }}>
                                 {renderRichText(blockContent.rich_text, blockColor)}
                             </h3>
                         );

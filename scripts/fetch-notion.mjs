@@ -410,11 +410,11 @@ async function buildRoadmap() {
     const items = await Promise.all(response.results.map(async (page) => {
         const item = {
             id: page.id,
-            title: page.properties.Entry?.title[0]?.plain_text || "Untitled",
-            slug: (page.properties.Entry?.title[0]?.plain_text || "Untitled").toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+            title: page.properties.Entry?.title.map(t => t.plain_text).join("") || "Untitled",
+            slug: (page.properties.Entry?.title.map(t => t.plain_text).join("") || "Untitled").toLowerCase().replace(/[^a-z0-9]+/g, '-'),
             status: page.properties.Category?.multi_select?.[0]?.name || "Update",
             date: page.properties.Date?.date?.start || "",
-            description: page.properties.Notes?.rich_text[0]?.plain_text || "",
+            description: page.properties.Notes?.rich_text.map(t => t.plain_text).join("") || "",
             imageUrl: "/images/logo.png",
             blocks: []
         };
@@ -474,13 +474,13 @@ async function buildWiki() {
     
     // We fetch pages first
     const items = await Promise.all(response.results.map(async (page) => {
-        const title = page.properties['Indicator Name']?.title[0]?.plain_text || "Untitled";
+        const title = page.properties['Indicator Name']?.title.map(t => t.plain_text).join("") || "Untitled";
         const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
         const tags = page.properties['Tags']?.multi_select?.map((t) => t.name) || [];
         const indicatorUrl = page.properties['Indicator URL']?.url || "";
         const screenshotProp = page.properties['Screenshot'];
-        const hook = page.properties['Hook']?.rich_text[0]?.plain_text;
-        const cta = page.properties['CTA']?.rich_text[0]?.plain_text;
+        const hook = page.properties['Hook']?.rich_text.map(t => t.plain_text).join("");
+        const cta = page.properties['CTA']?.rich_text.map(t => t.plain_text).join("");
         
         let rawScreenshotUrl = "";
         if (screenshotProp?.files?.[0]) {
@@ -493,7 +493,7 @@ async function buildWiki() {
             slug: slug,
             tags: tags,
             categories: page.properties.Suite?.multi_select?.map((s) => s.name) || ["General"],
-            summary: page.properties['Core Concept']?.rich_text[0]?.plain_text || "",
+            summary: page.properties['Core Concept']?.rich_text.map(t => t.plain_text).join("") || "",
             imageUrl: "/images/logo.png",
             screenshotUrl: "",
             indicatorUrl: indicatorUrl,
@@ -566,8 +566,8 @@ async function buildEducation() {
                 categories: ["Education"],
                 summary: "", // Will extract from blocks
                 imageUrl: "/images/logo.png",
-                hook: page.properties.Hook?.rich_text[0]?.plain_text || "",
-                cta: page.properties.CTA?.rich_text[0]?.plain_text || "",
+                hook: page.properties.Hook?.rich_text.map(t => t.plain_text).join("") || "",
+                cta: page.properties.CTA?.rich_text.map(t => t.plain_text).join("") || "",
                 blocks: []
             };
 
@@ -626,7 +626,7 @@ async function buildPolicies() {
     const items = await Promise.all(Object.entries(policyIds).map(async ([slug, pageId]) => {
         // Fetch the full page object to get title
         const page = await notion.pages.retrieve({ page_id: pageId });
-        const pageTitle = page.properties.title?.title[0]?.plain_text || page.properties.Name?.title[0]?.plain_text || slug.charAt(0).toUpperCase() + slug.slice(1);
+        const pageTitle = page.properties.title?.title.map(t => t.plain_text).join("") || page.properties.Name?.title.map(t => t.plain_text).join("") || slug.charAt(0).toUpperCase() + slug.slice(1);
 
         const item = {
             id: pageId,
@@ -635,8 +635,8 @@ async function buildPolicies() {
             categories: ["Policy"],
             summary: "",
             imageUrl: "/images/logo.png",
-            hook: page.properties.Hook?.rich_text[0]?.plain_text || "",
-            cta: page.properties.CTA?.rich_text[0]?.plain_text || "",
+            hook: page.properties.Hook?.rich_text.map(t => t.plain_text).join("") || "",
+            cta: page.properties.CTA?.rich_text.map(t => t.plain_text).join("") || "",
             blocks: []
         };
 
@@ -705,16 +705,16 @@ async function buildStrategies() {
     const response = await fetchNotionDatabase(STRATEGY_DATABASE_ID, {});
     
     const items = await Promise.all(response.results.map(async (page) => {
-        const title = page.properties['Indicator Name']?.title[0]?.plain_text || "Untitled";
+        const title = page.properties['Indicator Name']?.title.map(t => t.plain_text).join("") || "Untitled";
         const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-        const hook = page.properties['Hook']?.rich_text[0]?.plain_text;
-        const cta = page.properties['CTA']?.rich_text[0]?.plain_text;
+        const hook = page.properties['Hook']?.rich_text.map(t => t.plain_text).join("");
+        const cta = page.properties['CTA']?.rich_text.map(t => t.plain_text).join("");
         
         const item = {
             id: page.id,
             title: title,
             slug: slug,
-            summary: page.properties['Description']?.rich_text[0]?.plain_text || page.properties['Core Concept']?.rich_text[0]?.plain_text || "",
+            summary: page.properties['Description']?.rich_text.map(t => t.plain_text).join("") || page.properties['Core Concept']?.rich_text.map(t => t.plain_text).join("") || "",
             imageUrl: "/images/logo.png",
             hook: hook,
             cta: cta,

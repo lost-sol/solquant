@@ -4,13 +4,14 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export const metadata = {
+  alternates: { canonical: "/strategies" },
   title: "Strategy Explorer | SolQuant",
   description: "Explore institutional-grade quantitative trading strategies with full transparency. Detailed backtest performance across 15+ tokens including SOL, ETH, and BTC.",
   openGraph: {
     title: "Strategy Explorer | SolQuant",
     description: "Explore institutional-grade quantitative trading strategies with full transparency.",
     type: "website",
-    url: "https://solquant.xyz/strategies",
+    url: "/strategies",
     images: [
       {
         url: "/images/notion/3202e378-b76a-804b-859e-f9696f2626b5_b441b5c5-og.jpg", // Using Mean Reversion as the featured explorer image

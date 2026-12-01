@@ -46,11 +46,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return {
     title,
     description,
+    alternates: { canonical: `/strategies/explore/${id}` },
     openGraph: {
       title,
       description,
       type: "article",
-      url: `https://solquant.xyz/strategies/explore/${id}`,
+      url: `/strategies/explore/${id}`,
+      siteName: "SolQuant",
       images: [
         {
           url: ogImage,

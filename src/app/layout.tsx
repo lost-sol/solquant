@@ -4,36 +4,25 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import AnimatedBackground from "@/components/AnimatedBackground";
 import { Header } from "@/components/Header";
 import "./globals.css";
+import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, siteOpenGraph, organizationJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://solquant.xyz"),
-    title: "SolQuant | Stop Guessing. Start Seeing.",
-    description: "High-precision tools for traders who want to see the market's wireframe—the hidden structure of volume, leverage, and time.",
+    metadataBase: new URL(SITE_URL),
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    // No openGraph.url or alternates.canonical here: they are inherited by every route.
+    // Each page sets its own via pageMeta() / generateMetadata.
     openGraph: {
-        title: "SolQuant | Stop Guessing. Start Seeing.",
-        description: "High-precision tools for traders who want to see the market's wireframe—the hidden structure of volume, leverage, and time.",
-        url: "https://solquant.xyz/",
-        siteName: "SolQuant",
-        images: [
-            {
-                url: "/images/twitter-header.png",
-                width: 1500,
-                height: 500,
-                alt: "SolQuant",
-            },
-        ],
-        locale: "en_US",
-        type: "website",
+        ...siteOpenGraph,
+        title: SITE_TITLE,
+        description: SITE_DESCRIPTION,
     },
     twitter: {
         card: "summary_large_image",
-        title: "SolQuant | Stop Guessing. Start Seeing.",
-        description: "High-precision tools for traders who want to see the market's wireframe—the hidden structure of volume, leverage, and time.",
-        creator: "@SolQuant",
+        title: SITE_TITLE,
+        description: SITE_DESCRIPTION,
+        creator: "@Sol_Quant",
         images: ["/images/twitter-header.png"],
-    },
-    alternates: {
-        canonical: "https://solquant.xyz/",
     },
 };
 
@@ -52,6 +41,10 @@ export default function RootLayout({
             <body
                 className="antialiased bg-background text-foreground"
             >
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+                />
                 <div className="relative flex flex-col min-h-screen">
                     <AnimatedBackground />
                     <Header />

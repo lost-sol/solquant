@@ -1,10 +1,18 @@
 import { MetadataRoute } from 'next';
-import { getRoadmap, getWikiArticles, getEducationArticles, getStrategies } from '@/lib/notion';
+import { getRoadmap, getWikiArticles, getEducationArticles } from '@/lib/notion';
+import manifest from '@/data/backtest-explorer/manifest.json';
+
+// lastModified is only set where we have a real content date. Using new Date() stamps
+// every URL with the build time, which tells search engines nothing.
+function realDate(value?: string) {
+  if (!value) return undefined;
+  const d = new Date(value);
+  return isNaN(d.getTime()) ? undefined : d;
+}
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://solquant.xyz';
 
-  // Static routes
   const staticRoutes = [
     '',
     '/about',
@@ -13,26 +21,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/strategies',
     '/education',
     '/docs',
+    '/lab',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1 : 0.8,
   }));
 
-  // Dynamic routes from Notion
-  const [roadmap, wiki, education, strategies] = await Promise.all([
+  const [roadmap, wiki, education] = await Promise.all([
     getRoadmap(),
     getWikiArticles(),
     getEducationArticles(),
-    getStrategies(),
   ]);
 
   const roadmapRoutes = (roadmap || [])
     .filter((item: any) => item.slug)
     .map((item: any) => ({
       url: `${baseUrl}/lab/${item.slug}`,
-      lastModified: item.date && !isNaN(new Date(item.date).getTime()) ? new Date(item.date) : new Date(),
+      lastModified: realDate(item.date),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     }));
@@ -41,7 +47,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((item: any) => item.slug)
     .map((item: any) => ({
       url: `${baseUrl}/docs/${item.slug}`,
-      lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     }));
@@ -50,25 +55,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((item: any) => item.slug)
     .map((item: any) => ({
       url: `${baseUrl}/education/${item.slug}`,
-      lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     }));
 
-  const strategyRoutes = (strategies || [])
-    .filter((item: any) => item.slug)
-    .map((item: any) => ({
-      url: `${baseUrl}/strategies/${item.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
-      priority: 0.9,
-    }));
+  // Backtest explorer pages. The older Notion /strategies/[slug] pages are thin
+  // duplicates of these and are redirected in next.config.ts, so they are not listed.
+  const explorerRoutes = (manifest.strategies || []).map((s: { id: string }) => ({
+    url: `${baseUrl}/strategies/explore/${s.id}`,
+    lastModified: realDate(manifest.generated_at),
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  }));
 
   return [
     ...staticRoutes,
     ...roadmapRoutes,
     ...wikiRoutes,
     ...educationRoutes,
-    ...strategyRoutes,
+    ...explorerRoutes,
   ];
 }

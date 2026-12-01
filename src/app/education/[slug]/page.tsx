@@ -39,10 +39,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
         title,
         description,
+        alternates: { canonical: `/education/${resolvedParams.slug}` },
         openGraph: {
             title,
             description,
             type: "article",
+            url: `/education/${resolvedParams.slug}`,
+            siteName: "SolQuant",
             images: [
                 {
                     url: ogImageUrl,

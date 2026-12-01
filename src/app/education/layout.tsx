@@ -28,7 +28,7 @@ export default async function EducationLayout({
             {/* Sidebar Desktop */}
             <aside className="w-full md:w-64 flex-shrink-0">
                 <div className="mb-8">
-                    <h1 className="text-3xl font-bold mb-6 wireframe-text">Education</h1>
+                    <p className="text-3xl font-bold mb-6 wireframe-text">Education</p>
                     <nav className="space-y-1">
                         {Object.entries(categories).map(([category, items]: [string, any]) => (
                             <div key={category}>

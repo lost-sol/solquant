@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { getRoadmap, getWikiArticles } from "@/lib/notion";
 import FAQ from "@/components/FAQ";
+import { faqJsonLd } from "@/data/faq";
+import { pageMeta, SITE_TITLE, SITE_DESCRIPTION } from "@/lib/seo";
 import ExplorerCard from "@/components/explorer/ExplorerCard";
 import manifest from "@/data/backtest-explorer/manifest.json";
 import Hero from "@/components/Hero";
@@ -31,6 +33,8 @@ const PRICING_FEATURES: FeatureItem[] = [
     { label: "PVSRA Volume Trend", values: [true, true, true] },
     { label: "Community Library", values: [true, true, true] },
 ];
+
+export const metadata = pageMeta("/", SITE_TITLE, SITE_DESCRIPTION);
 
 export default async function Home() {
     const [roadmapItems, wikiArticles] = await Promise.all([
@@ -381,6 +385,10 @@ export default async function Home() {
             </section>
 
             {/* FAQ Section */}
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+            />
             <FAQ />
         </div>
     );

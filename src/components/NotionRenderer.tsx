@@ -68,10 +68,11 @@ const RenderBlocks = ({ blocks }: { blocks: any[] }) => {
                         );
 
                     case 'heading_1':
+                        // Rendered as h2: the page template already owns the single h1.
                         return (
-                            <h1 key={block.id} className={`text-4xl mt-12 mb-6 border-b border-border pb-4 ${blockColor || 'text-white'}`} style={{ textTransform: 'none' }}>
+                            <h2 key={block.id} className={`text-4xl mt-12 mb-6 border-b border-border pb-4 ${blockColor || 'text-white'}`} style={{ textTransform: 'none' }}>
                                 {renderRichText(blockContent.rich_text, blockColor)}
-                            </h1>
+                            </h2>
                         );
                     case 'heading_2':
                         return (

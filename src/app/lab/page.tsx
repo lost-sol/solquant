@@ -1,12 +1,14 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { getRoadmap } from "@/lib/notion";
 
-export const metadata: Metadata = {
-    title: "Lab | SolQuant",
-    description: "Internal research, upcoming releases, and platform updates.",
-};
+export const metadata: Metadata = pageMeta(
+    "/lab",
+    "Lab | SolQuant",
+    "Internal research, upcoming releases, and platform updates.",
+);
 
 function formatDate(dateStr: string) {
     const [year, month, day] = dateStr.split('-').map(Number);
